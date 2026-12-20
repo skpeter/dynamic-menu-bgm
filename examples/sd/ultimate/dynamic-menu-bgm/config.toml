@@ -1,0 +1,3 @@
+# Optional. Delete this file and the defaults below are used.
+fade = 0.5      # seconds of crossfade when the version changes; 0 = hard cut
+debug = false   # true: log menus, every song the game opens, and which versions were found

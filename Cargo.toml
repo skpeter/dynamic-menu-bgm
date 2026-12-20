@@ -1,0 +1,24 @@
+[package]
+name = "dynamic_menu_bgm"
+version = "0.1.0"
+authors = ["skpeter"]
+edition = "2021"
+description = "Smash Ultimate (13.0.5) Skyline plugin: swaps menu BGM to an alternate version per menu scene, in sync."
+
+[package.metadata.skyline]
+titleid = "01006A800016E000"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+skyline = { git = "https://github.com/ultimate-research/skyline-rs.git" }
+serde = { version = "1", features = ["derive"] }
+toml = { version = "0.8", default-features = false, features = ["parse"] }
+
+[profile.dev]
+panic = "abort"
+
+[profile.release]
+panic = "abort"
+lto = true

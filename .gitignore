@@ -1,0 +1,12 @@
+target/
+dist/
+*.zip
+*.nro
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+# Song files are copyrighted. Do not commit.
+*.nus3audio
+*.wav
+*.exe

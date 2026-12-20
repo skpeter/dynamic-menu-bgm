@@ -1,0 +1,8 @@
+display_name = "Dynamic Menu BGM"
+authors = "skpeter"
+version = "0.1.0"
+description = """
+Plays another version of the menu song on specific menus (e.g. character select), in sync, with a crossfade.
+Versions go in sd:/ultimate/dynamic-menu-bgm/<song file name>/css.nus3audio (sss, rules, menu, title).
+"""
+category = "Music"
