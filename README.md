@@ -1,7 +1,7 @@
 # Dynamic Menu BGM
 
-Skyline plugin for Super Smash Bros. Ultimate 13.0.5. While certain menus are open, it plays another
-version of the song that's playing. It stays at the same point in the song and crossfades over 0.5 s.
+Mod/ plugin for Super Smash Bros. Ultimate 13.0.5. While certain menus are open, it plays another
+version of the song that's playing. It stays at the same point in the song and fades between each version.
 For example, Rivals of Aether II's *Main Menu* mix turns into its *Fighter Select* mix on the character
 select screen, and back when you leave.
 
@@ -101,10 +101,3 @@ SD zip:
 bash scripts/package-sd.sh
 # Windows: powershell -File scripts/package-sd.ps1
 ```
-
-## Tools (optional)
-
-The plugin doesn't need these.
-
-- `tools/nxopus.c`: inspect, decode and encode lopus `.nus3audio` (links against libopus).
-- `tools/make_versions.py`: pre-aligns versions into identical layouts with `nxopus`.
