@@ -1,10 +1,6 @@
 # Dynamic Menu BGM
 
-Mod/ plugin for Super Smash Bros. Ultimate 13.0.5. While certain menus are open, it plays another
-version of the song that's playing. It stays at the same point in the song and fades between each version.
-
-**Status:** working in OpenSmash (game 13.0.5, real ARCropolis), tested with plain `.nus3audio` files.
-Not yet run on a Switch or an emulator.
+Mod/ plugin for Super Smash Bros. Ultimate 13.0.5. While certain menus are open, it plays another version of the song that's playing. It stays at the same point in the song and fades between each version.
 
 ## Install
 
